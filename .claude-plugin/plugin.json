@@ -1,0 +1,11 @@
+{
+  "name": "flutter-flavor",
+  "description": "Scaffold Flutter projects with flavors (dev, staging, prod) using flutter_flavorizr",
+  "version": "1.0.0",
+  "author": {
+    "name": "Zulfadli Fauzi"
+  },
+  "commands": [
+    "./commands/create-flutter.md"
+  ]
+}
