@@ -1,0 +1,14 @@
+{
+  "name": "flutter-flavor-marketplace",
+  "description": "Flutter flavor scaffolding plugins for Claude Code",
+  "owner": {
+    "name": "Zulfadli Fauzi"
+  },
+  "plugins": [
+    {
+      "name": "flutter-flavor",
+      "source": "./plugins/flutter-flavor",
+      "description": "Scaffold Flutter projects with flavors (dev, staging, prod) using flutter_flavorizr"
+    }
+  ]
+}

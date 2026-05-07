@@ -1,6 +1,6 @@
 ---
 description: Create a new Flutter project with dev, staging, and prod flavors
-argument-hint: <project_name> [org (default: com.example)]
+argument-hint: "<project_name> [org (default: com.example)]"
 allowed-tools: Bash, Read, Edit, Write, Glob
 ---
 
